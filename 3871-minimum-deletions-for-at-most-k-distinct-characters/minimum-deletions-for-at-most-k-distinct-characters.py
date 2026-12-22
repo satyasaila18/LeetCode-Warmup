@@ -8,6 +8,8 @@ class Solution:
                 freq[i]=1
         sc=sorted(freq.values())
         dell=0
+        if len(freq)<=k:
+            return 0
 
         while len(sc)>k:
             dell+=sc.pop(0)
