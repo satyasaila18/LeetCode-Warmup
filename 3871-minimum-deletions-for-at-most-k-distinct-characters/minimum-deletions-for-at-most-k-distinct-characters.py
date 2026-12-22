@@ -6,7 +6,7 @@ class Solution:
                 freq[i]+=1
             else:
                 freq[i]=1
-        if len(freq)<=k:
+        if len(freq)<=0:
             return 0
         sc=sorted(freq.values())
         dell=0
